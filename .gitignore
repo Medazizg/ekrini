@@ -1,0 +1,23 @@
+# Claude AI local memory — never commit
+.claude/
+
+# Node
+ekrini/node_modules/
+ekrini/.expo/
+ekrini/dist/
+ekrini/web-build/
+
+# Env files
+ekrini/.env
+ekrini/.env.local
+ekrini/.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
